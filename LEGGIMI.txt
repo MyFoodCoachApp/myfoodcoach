@@ -1,0 +1,10 @@
+MYFOOD COACH - PASSO 1
+
+1. Estrai lo ZIP sul PC Windows.
+2. Apri la cartella con Visual Studio Code.
+3. Apri il terminale e avvia: python -m http.server 8000
+4. Visita http://localhost:8000 dal browser.
+5. Per installare su un telefono servira pubblicare su un sito HTTPS.
+
+Questa e una base PWA sperimentale, non un account online. I dati sono salvati nel browser. Non pubblicarla ancora con dati reali.
+Visual in this file was generated with Microsoft Copilot.
